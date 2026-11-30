@@ -259,6 +259,14 @@ Possible use:
 mosaic). Check that overlapping images agree pixel-wise after GPS alignment. If they come from different dates or
 sources, lean and b can differ and each image must be calibrated on its own.
 
+## Simulating the satellite camera
+
+[`docs/satellite_simulation.md`](docs/satellite_simulation.md) shows how to render synthetic satellite images with this
+camera: the lean ℓ measured on CrossGeo satellite images (232 measurable of 297 sampled, 92 scenes; most scenes
+ℓ ≈ (0, 0.175), 9.9° off nadir, roofs shifted north), the lean range the simulator samples, simulated examples next to real images, and why a tilted orthographic
+camera alone is not enough (it squashes the ground by cos θ along ℓ). The figures there have Chinese labels; the page
+describes them in English.
+
 ## Limitations
 
 - The example's mesh is a stand-in reconstructed from the same flight's UAV depth (Poisson fills unseen facades), and
