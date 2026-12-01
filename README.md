@@ -1,5 +1,15 @@
 # sat-uv-volume
 
+![Simulated vs real satellite images of the same buildings, six CrossGeo scenes](docs/figures/simulation/sim_vs_real_6_scenes.png)
+
+Simulated vs real satellite images, one row per CrossGeo scene (New York, Bern, Copenhagen, Budapest, Hong Kong,
+San Juan). (1) A box the size of the real building, simulated with the scene's median lean; (2) the real satellite
+image; (3) the real image with the building's base (dashed) and roof (yellow) where the leaned camera puts them, from
+this image's fitted lean and offset and the UAV building height; (4) the real footprint extruded to roof height and
+simulated with the camera of (3). Labels are in Chinese; numbers and details in
+[`docs/satellite_simulation.md`](docs/satellite_simulation.md#5-simulated-vs-real-satellite-images). Real satellite
+imagery © Google.
+
 Ground-truth **satellite UV volume** of one building. The satellite camera is calibrated either from a 3D mesh of the
 building (method A) or from the UAV views of the same place (method B: e.g. the two UAV images of a CrossGeo pair);
 the UV volume itself is defined on a cube around the building.
